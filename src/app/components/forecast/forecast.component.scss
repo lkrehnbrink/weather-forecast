@@ -1,0 +1,27 @@
+@use 'sass:math';
+
+.forecast-periods {
+  display: flex;
+  gap: 1rem;
+
+  width: 100%;
+
+  flex-direction: row;
+  overflow-x: scroll;
+  flex-wrap: nowrap;
+
+  app-forecast-period {
+    align-self: stretch;
+  }
+
+  &--Daily {
+    app-forecast-period {
+      flex: 0 0 math.percentage(math.div(1, 6));
+    }
+  }
+  &--Hourly {
+    app-forecast-period {
+      flex: 0 0 200px;
+    }
+  }
+}

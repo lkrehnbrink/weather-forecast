@@ -1,0 +1,6 @@
+<h2>{{ type() }} weather for {{ currentCityAndState() }}</h2>
+<div [class]="`forecast-periods forecast-periods--${type()}`">
+  @for (period of forecast().periods; track $index) {
+  <app-forecast-period [type]="type()" [period]="period" />
+  }
+</div>

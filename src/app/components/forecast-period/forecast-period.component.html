@@ -1,0 +1,15 @@
+<div class="card">
+  <div class="card-header d-flex">
+    <strong>
+      {{ type() === 'Daily' ? period().name : period().startTime | date : 'h a' }}
+    </strong> <span class="ms-auto">{{ period().startTime | date : 'shortDate' }}</span>
+  </div>
+  <img [src]="period().icon" alt="" class="card-img">
+  <div class="card-body">
+    <p class="card-title">
+      <span class="badge text-bg-primary">{{ period().temperature }} {{ period().temperatureUnit
+        }}</span>
+    </p>
+    <small class="card-text">{{ type() === 'Daily' ? period().detailedForecast : period().shortForecast }}</small>
+  </div>
+</div>
