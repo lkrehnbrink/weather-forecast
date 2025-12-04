@@ -39,9 +39,9 @@ export class AppComponent {
   //
   // Desired changes - use constructor, ngOnInit, or another lifecycle hook to request
   // the user's location on component load
-  async ngAfterViewInit(): Promise<void> {
-    await this.getForecast();
-  }
+  // async ngAfterViewInit(): Promise<void> {
+  //   await this.getForecast();
+  // }
 
   /**
    * Requests the users location and gets the daily and hourly forecasts
