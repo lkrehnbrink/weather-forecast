@@ -5,44 +5,6 @@
 </nav>
 
 <div class="container-fluid py-3">
-  @if (forecast()) {
-    <!--
-      TODO: add a tab mechanism that allows the user to toggle between the available
-      weather forecast types.
-    -->
-    <ul class="nav nav-pills mb-2">
-      @for (forecast of forecasts; track $index) {
-      <li class="nav-item">
-        <button class="nav-link" [class.active]="activeForecast() === forecast" aria-current="page"
-          (click)="activeForecast.set($any(forecast))">{{ forecast }}</button>
-      </li>
-      }
-    </ul>
-
-    <!--
-      TODO: display the active weather forecast
-    -->
-    <app-forecast [type]="activeForecast()" [forecast]="$any(forecast())" />
-  } @else {
-    <!--
-      TODO: show an error message if the user declines geolocation or an error occurs.
-    -->
-    @if (errorMessage()) {
-      <p [style.color]="'red'">{{ errorMessage() }}</p>
-    }
-
-    <!--
-      TODO: add a button to load the forecast
-    -->
-    <button class="btn btn-primary mt-3" (click)="getForecast()">Load Forecast</button>
-  }
-
-  <!--
-    TODO: add a loading indicator component to the page
-  -->
-  @if (loading()) {
-    <app-loading-indicator />
-  }
-
+  
   <router-outlet />
 </div>

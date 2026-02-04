@@ -1,44 +1,3 @@
-export interface ForecastPeriod {
-  detailedForecast: string;
-  dewpoint: {
-    unitCode: string;
-    value: number;
-  };
-  endTime: string;
-  icon: number;
-  isDaytime: boolean;
-  name: string;
-  number: number;
-  probabilityOfPrecipitation: {
-    unitCode: string;
-    value: number;
-  };
-  relativeHumidity: {
-    unitCode: string;
-    value: number;
-  };
-  shortForecast: string;
-  startTime: string;
-  temperature: number;
-  temperatureTrend: any;
-  temperatureUnit: string;
-  windDirection: string;
-  windSpeed: string;
-}
-
-export interface Forecast {
-  elevation: {
-    unitCode: string;
-    value: number;
-  };
-  forecastGenerator: string;
-  generatedAt: string;
-  periods: ForecastPeriod[];
-  units: string;
-  updateTime: string;
-  validTimes: string;
-}
-
 export interface GridForecast {
   '@context': any[];
   id: string;
@@ -84,4 +43,45 @@ export interface GridForecast {
     timeZone: string;
     radarStation: string;
   };
+}
+
+export interface ForecastPeriod {
+  detailedForecast: string;
+  dewpoint: {
+    unitCode: string;
+    value: number;
+  };
+  endTime: string;
+  icon: number;
+  isDaytime: boolean;
+  name: string;
+  number: number;
+  probabilityOfPrecipitation: {
+    unitCode: string;
+    value: number;
+  };
+  relativeHumidity: {
+    unitCode: string;
+    value: number;
+  };
+  shortForecast: string;
+  startTime: string;
+  temperature: number;
+  temperatureTrend: any;
+  temperatureUnit: string;
+  windDirection: string;
+  windSpeed: string;
+}
+
+export interface Forecast {
+  elevation: {
+    unitCode: string;
+    value: number;
+  };
+  forecastGenerator: string;
+  generatedAt: string;
+  periods: ForecastPeriod[];
+  units: string;
+  updateTime: string;
+  validTimes: string;
 }
